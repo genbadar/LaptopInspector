@@ -39,7 +39,7 @@ No third-party Go packages are required.
 ### Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/LaptopDiagnostics.git
+git clone https://github.com/genbadar/LaptopDiagnostics.git
 ```
 
 ### Navigate to the project
